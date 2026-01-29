@@ -3,6 +3,7 @@
 
 # プロフィール
 
+西口晴人<br>
 大阪公立大学工業高等専門学校 4年次<br>
 [GitHub](https://github.com/r-1317/)<br>
 [AtCoder](https://atcoder.jp/users/r1317) (緑/青)
@@ -73,6 +74,7 @@
 
 - 統計検定 2級 合格
 
+- Deep Learning 基礎講座 2025 Autumn 修了
 
 # 成果物等
 
