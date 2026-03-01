@@ -18,14 +18,16 @@
 [chokudaiサーチ](https://chokudai.hatenablog.com/entry/2017/04/12/055515)を使用した。<br>
 結果は147位(744人中)<br>
 パフォーマンスは1872<br>
-![AtCoder Huristic Conetst 059 の解](img/AHC059_0000.gif)<br>
+<!-- ![AtCoder Huristic Conetst 059 の解](img/AHC059_0000.gif)<br> -->
+<video src="./img/AHC059_0000.mp4" controls="true" width="500"></video><br>
 [https://atcoder.jp/contests/ahc059/submissions/72330505](https://atcoder.jp/contests/ahc059/submissions/72330505)
 
 ### 例2: AHC042の解法
 より少ない手数で、福神を落とさずに鬼をすべて落とすという問題<br>
 [chokudaiサーチ](https://chokudai.hatenablog.com/entry/2017/04/12/055515)を使用した。<br>
 結果は273位(1027人中)<br>
-![AtCoder Huristic Conetst 042 の解](img/AHC042_0000.gif)<br>
+<!-- ![AtCoder Huristic Conetst 042 の解](img/AHC042_0000.gif)<br> -->
+<video src="./img/AHC042_0000.mp4" controls="true" width="500"></video><br>
 [https://atcoder.jp/contests/ahc042/submissions/62337542](https://atcoder.jp/contests/ahc042/submissions/62337542)
 
 <!-- 例はそのうち更新する -->
