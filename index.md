@@ -1,19 +1,16 @@
 # ポートフォリオ
-(2026年1月時点)
+(2026年3月時点)
 
 # プロフィール
 
 西口晴人<br>
 大阪公立大学工業高等専門学校 4年次<br>
 [GitHub](https://github.com/r-1317/)<br>
-[AtCoder](https://atcoder.jp/users/r1317) (緑/青)
-
-<object data="https://r.1317.jp/AtCoder-Rating-Widget/widgets/r1317.html" type="text/html" width="288" height="155"></object>
+[AtCoder](https://atcoder.jp/users/r1317)
 
 # 経験等
 ## AtCoder
-[https://atcoder.jp/users/r1317](https://atcoder.jp/users/r1317)<br>
-アルゴリズムは緑で、ヒューリスティックは水色<br>
+<object data="https://r.1317.jp/AtCoder-Rating-Widget/widgets/r1317.html" type="text/html" width="320" height="140"></object><br>
 主にヒューリスティックに力を入れている<br>
 
 ### 例1: AHC059の解法
@@ -91,6 +88,14 @@
 - **オセロAI**<br>
   [https://github.com/r-1317/othello](https://github.com/r-1317/othello)<br>
   MiniMax法, Alpha-Beta法を用いた古典的AI
+
+- **AtCoder Rating Widget**<br>
+  ↓このウィジェット<br>
+  <object data="https://r.1317.jp/AtCoder-Rating-Widget/widgets/r1317.html" type="text/html" width="320" height="140"></object><br>
+  [https://github.com/r-1317/AtCoder-Rating-Widget/](https://github.com/r-1317/AtCoder-Rating-Widget/)<br>
+  AtCoderのレーティングを自動で更新するウィジェット<br>
+  本ページ上部でも使用されている<br>
+
 
 <!-- -   **高専祭の展示物** (2年生)<br>
   単語リストの作成を担当<br>
