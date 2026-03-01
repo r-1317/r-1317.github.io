@@ -8,6 +8,8 @@
 [GitHub](https://github.com/r-1317/)<br>
 [AtCoder](https://atcoder.jp/users/r1317) (緑/青)
 
+<object data="https://r.1317.jp/AtCoder-Rating-Widget/widgets/r1317.html" type="text/html" width="288" height="155"></object>
+
 # 経験等
 ## AtCoder
 [https://atcoder.jp/users/r1317](https://atcoder.jp/users/r1317)<br>
