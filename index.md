@@ -11,11 +11,11 @@
 # 経験等
 ## AtCoder
 <object data="https://r.1317.jp/AtCoder-Rating-Widget/widgets/r1317.html" type="text/html" width="320" height="140"></object><br>
-主にヒューリスティックに力を入れている<br>
+上記のレーティングを見ていただくとわかるように、Heuristicの方を得意としています。<br>
 
 ### 例1: AHC059の解法
 数字をスタックに積み、その中で対消滅させていく問題<br>
-[chokudaiサーチ](https://chokudai.hatenablog.com/entry/2017/04/12/055515)を使用した。<br>
+[chokudaiサーチ](https://chokudai.hatenablog.com/entry/2017/04/12/055515)を使用した解法を作成しました。<br>
 結果は147位(744人中)<br>
 パフォーマンスは1872<br>
 <!-- ![AtCoder Huristic Conetst 059 の解](img/AHC059_0000.gif)<br> -->
@@ -24,7 +24,7 @@
 
 ### 例2: AHC042の解法
 より少ない手数で、福神を落とさずに鬼をすべて落とすという問題<br>
-[chokudaiサーチ](https://chokudai.hatenablog.com/entry/2017/04/12/055515)を使用した。<br>
+同様に、chokudaiサーチを使用した解法を作成しました。<br>
 結果は273位(1027人中)<br>
 <!-- ![AtCoder Huristic Conetst 042 の解](img/AHC042_0000.gif)<br> -->
 <video src="./img/AHC042_0000.mp4" controls="true" width="600"></video><br>
@@ -52,23 +52,23 @@
 ## プログラミング言語
 
 - **Python**<br>
-  AtCoder等で使用
+  AtCoder等で使用しており、私が最も得意とする言語です。
 
 <!-- - **C言語**<br>
   学校の授業で習うレベル -->
 
 ## ソフトウェア (ウェブサービス)
 - **Git/GitHub**<br>
-  最低限の基本的な操作ができる
+  clone,commit,push,pull など、最低限の基本的な操作をすることができます。
 
 - **VSCode**<br>
-  普段からプログラミングに使用している
+  普段からプログラミングに使用しています。
 
 - **Windows**<br>
-  学校用ノートPCで使用
+  学校用のノートPCで使用しています。
 
 - **Linux Mint**<br>
-  自宅のデスクトップPCで使用
+  2023年7月頃から、自宅のメインPCで使用しています。<br>
 
 ## 資格など
 - TOEIC L&R 815 点取得
@@ -95,8 +95,7 @@
   ↓このウィジェット<br>
   <object data="https://r.1317.jp/AtCoder-Rating-Widget/widgets/r1317.html" type="text/html" width="320" height="140"></object><br>
   [https://github.com/r-1317/AtCoder-Rating-Widget/](https://github.com/r-1317/AtCoder-Rating-Widget/)<br>
-  AtCoderのレーティングを自動で更新するウィジェット<br>
-  本ページ上部でも使用されている<br>
+  AtCoderのレーテにでも使用しています。<br>
 
 
 <!-- -   **高専祭の展示物** (2年生)<br>
