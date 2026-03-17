@@ -11,7 +11,8 @@
 # 経験等
 ## AtCoder
 <object data="https://r.1317.jp/AtCoder-Rating-Widget/widgets/r1317.html" type="text/html" width="320" height="140"></object><br>
-上記のレーティングを見ていただくとわかるように、Heuristicの方を得意としています。<br>
+レーティングに現れているように、Heuristicの方を得意としています。<br>
+なお、このレーティング表示ウィジェットは、自作のものです。詳細は、[GitHubリポジトリ](https://github.com/r-1317/AtCoder-Rating-Widget/)をご参照ください。
 
 ### 例1: AHC059の解法
 数字をスタックに積み、その中で対消滅させていく問題<br>
@@ -82,11 +83,6 @@
 - **AtCoderで提出したコード群**<br>
   [https://github.com/r-1317/AtCoder](https://github.com/r-1317/AtCoder)
 
-<!--
--   **任意の文字列を先頭にもつ電子掲示板のトリップを生成するプログラム** -2023年7月 完成<br>
-  [https://github.com/r-1317/portfolio2/blob/main/tripkey.ipynb](https://github.com/r-1317/portfolio2/blob/main/tripkey.ipynb)
--->
-
 - **オセロAI**<br>
   [https://github.com/r-1317/othello](https://github.com/r-1317/othello)<br>
   MiniMax法, Alpha-Beta法を用いた古典的AI
@@ -95,18 +91,4 @@
   ↓このウィジェット<br>
   <object data="https://r.1317.jp/AtCoder-Rating-Widget/widgets/r1317.html" type="text/html" width="320" height="140"></object><br>
   [https://github.com/r-1317/AtCoder-Rating-Widget/](https://github.com/r-1317/AtCoder-Rating-Widget/)<br>
-  AtCoderのレーテにでも使用しています。<br>
-
-
-<!-- -   **高専祭の展示物** (2年生)<br>
-  単語リストの作成を担当<br>
-  [https://yyf999999999.github.io/typingprot/pages/difficultySelecter.html](https://yyf999999999.github.io/typingprot/pages/difficultySelecter.html) -->
- 
-<!-- -  **ThreadConnector** -2023年12月 完成<br>
-  [https://github.com/r-1317/ThreadConnector](https://github.com/r-1317/ThreadConnector)<br>
-  電子掲示板の複数partに別れたスレッドを結合するプログラム -->
-
-<!--
--  **Recall-Signature-Calculator** -2024年2月 完成<br>
-  [https://github.com/r-1317/Recall-Signature-Calculator](https://github.com/r-1317/Recall-Signature-Calculator)<br>都道府県知事・市町村長の解職請求に必要な署名数を計算するプログラム。
--->
+  本ポートフォリオ上部でも使用しています。<br>
