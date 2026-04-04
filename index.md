@@ -1,10 +1,10 @@
 # ポートフォリオ
-(2026年3月時点)
+(2026年4月時点)
 
 # プロフィール
 
 西口晴人<br>
-大阪公立大学工業高等専門学校 4年次<br>
+大阪公立大学工業高等専門学校 5年次<br>
 [GitHub](https://github.com/r-1317/)<br>
 [AtCoder](https://atcoder.jp/users/r1317)
 
@@ -32,6 +32,9 @@
 [https://atcoder.jp/contests/ahc042/submissions/62337542](https://atcoder.jp/contests/ahc042/submissions/62337542)
 
 <!-- 例はそのうち更新する -->
+
+## インターンシップ
+2025年8月25日から29日の5日間、サンリツオートメイション株式会社にてHailo-8による物体検知処理の性能評価のインターンシップに参加しました。
 
 <!-- ここに卒業研究を追加したい -->
 
