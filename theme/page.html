@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="$if(lang)$$lang$$else$ja$endif$">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$pagetitle$</title>
+$if(description-meta)$<meta name="description" content="$description-meta$">$endif$
+$for(header-includes)$
+$header-includes$
+$endfor$
+$if(highlighting-css)$
+<style>
+$highlighting-css$
+</style>
+$endif$
+</head>
+<body>
+$if(title)$
+<header class="banner"$if(titleid)$ id="$titleid$"$endif$>
+  <div class="wrap">
+    <h1>$title$</h1>
+    $if(subtitle)$<p>$subtitle$</p>$endif$
+  </div>
+</header>
+$endif$
+<div class="wrap layout">
+$if(table-of-contents)$
+  <nav aria-label="目次">
+    <details open>
+      <summary><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 4h2m3 0h11M1 9h2m3 0h11M1 14h2m3 0h11"/></svg>目次</summary>
+      $table-of-contents$
+    </details>
+  </nav>
+$endif$
+  <main>
+$body$
+  </main>
+</div>
+$if(table-of-contents)$
+<script>
+  const menu = document.querySelector('nav details');
+  const mobile = matchMedia('(max-width: 800px)');
+  function resizeMenu() { menu.open = !mobile.matches; }
+  resizeMenu();
+  mobile.addEventListener('change', resizeMenu);
+
+  const entries = Array.from(menu.querySelectorAll('a[href^="#"]'), link =>
+    [link, document.getElementById(decodeURIComponent(link.hash.slice(1)))]);
+  function updateCurrent() {
+    const current = entries.filter(([, heading]) =>
+      heading && heading.getBoundingClientRect().top <= 90).pop() || entries[0];
+    for (const entry of entries) {
+      if (entry === current) entry[0].setAttribute('aria-current', 'location');
+      else entry[0].removeAttribute('aria-current');
+    }
+  }
+  updateCurrent();
+  addEventListener('scroll', updateCurrent, {passive: true});
+</script>
+$endif$
+</body>
+</html>

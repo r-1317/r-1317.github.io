@@ -1,0 +1,107 @@
+<style>
+:root {
+  --ink: #111827;
+  --border: #e5e7eb;
+  --accent: #001FBF;
+  font: 16px/1.85 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans JP", sans-serif;
+  color: var(--ink);
+  background: white;
+  overflow-wrap: anywhere;
+  scroll-padding-top: 1.5rem;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.wrap { width: min(1080px, 90%); margin: auto; }
+.banner { border-bottom: 1px solid var(--border); }
+.banner .wrap { padding-block: 2rem; }
+.banner h1 { margin: 0; font-size: clamp(1.75rem, 3.5vw, 2.25rem); }
+.banner p { color: #526371; margin: .55rem 0 0; font-size: .92rem; }
+.layout { display: flex; align-items: start; gap: 6%; padding-block: 3rem 6rem; }
+nav {
+  flex: 0 0 24%;
+  min-width: 0;
+  position: sticky;
+  top: 1.5rem;
+  max-height: calc(100vh - 3rem);
+  overflow: auto;
+  font-size: .91rem;
+  line-height: 1.55;
+}
+summary { display: flex; align-items: center; gap: .6rem; font-weight: 700; cursor: pointer; }
+summary svg { color: var(--accent); }
+summary::after { content: "⌄"; margin-left: auto; color: #64748b; }
+details[open] summary::after { transform: rotate(180deg); }
+nav ul { list-style: none; padding: 0; margin: 1rem 0 0; border-left: 1px solid var(--border); }
+nav ul ul { margin: 0; border: 0; font-size: .86rem; }
+nav a {
+  display: block;
+  padding: .48rem .75rem .48rem 1rem;
+  margin-left: -1px;
+  border-left: 3px solid transparent;
+  text-decoration: none;
+  font-weight: 600;
+  color: #374151;
+}
+nav ul ul a { font-weight: 400; color: #536070; padding-left: 2rem; }
+nav a[aria-current] { color: var(--accent); border-color: var(--accent); }
+main { min-width: 0; width: min(100%, 48rem); margin-inline: auto; }
+h1, h2, h3, h4, h5, h6 { line-height: 1.4; margin: 2rem 0 1rem; text-wrap: pretty; }
+main h1 {
+  font-size: 1.55rem;
+  margin-top: 2.8rem;
+  padding-bottom: .72rem;
+  border-bottom: 1px solid var(--border);
+}
+main h1::before {
+  content: "";
+  display: inline-block;
+  width: .28rem;
+  height: 1em;
+  border-radius: .2rem;
+  margin-right: .65rem;
+  vertical-align: -.1em;
+  background: var(--accent);
+}
+h2 { font-size: 1.3rem; }
+h1 + h2 { margin-top: 1.4rem; }
+h3 { font-size: 1.12rem; }
+main > :first-child { margin-top: 0; }
+p { margin: .9rem 0; }
+a { color: var(--accent); text-underline-offset: .2em; text-decoration-thickness: 1px; }
+a:hover { color: var(--accent); text-decoration: underline; }
+main a[href^="http"]::after { content: "↗" / ""; font-size: .8em; margin-left: .18em; }
+ul, ol { padding-left: 1.5rem; }
+li::marker { color: #000; }
+main li + li { margin-top: .4rem; }
+img, video, object, iframe, embed, svg { max-width: 100%; vertical-align: middle; }
+img, video { height: auto; }
+object { margin-block: .4rem .75rem; }
+video { background: #111827; border-radius: 10px; }
+figure { margin-inline: 0; }
+figcaption { color: #6b7280; font-size: .9em; }
+blockquote { margin: 1.5rem 0; border-left: 3px solid var(--accent); padding: .1rem 1rem; color: #475569; }
+hr { border: 0; border-top: 1px solid var(--border); margin: 2rem 0; }
+code { font-size: .91em; background: #f3f4f6; padding: .15em .3em; border-radius: 4px; }
+pre { padding: 1rem; overflow: auto; line-height: 1.6; }
+pre code { padding: 0; background: transparent; }
+pre, table { border: 1px solid var(--border); border-radius: 10px; }
+table { display: block; width: fit-content; max-width: 100%; overflow: auto; border-spacing: 0; }
+th, td { padding: .5rem 1rem; }
+td { border-top: 1px solid var(--border); }
+pre, th, tbody tr:nth-child(even) { background: #fafafa; }
+@media (max-width: 800px) {
+  .banner .wrap { padding-block: 1.5rem; }
+  .layout { display: block; padding-block: 1.4rem 4rem; }
+  nav { position: static; max-height: none; margin-bottom: 2rem; padding: .85rem 1rem;
+        border: 1px solid var(--border); border-radius: 10px; }
+  main h1 { font-size: 1.35rem; }
+  main ul, main ol { padding-left: 1.15rem; }
+}
+@media (max-width: 340px) {
+  .wrap { width: calc(100% - 20px); }
+}
+@media print {
+  nav { display: none; }
+  .layout, main { display: block; width: 100%; }
+}
+</style>

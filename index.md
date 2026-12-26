@@ -1,12 +1,14 @@
-# ポートフォリオ
-(2026年4月時点)
+---
+title: ポートフォリオ
+subtitle: 2026年12月時点
+---
 
 # プロフィール
 
-西口晴人<br>
-大阪公立大学工業高等専門学校 5年次<br>
-[GitHub](https://github.com/r-1317/)<br>
-[AtCoder](https://atcoder.jp/users/r1317)
+r1317<br>
+大阪公立大学工業高等専門学校 5年次
+
+[GitHub](https://github.com/r-1317/)　[AtCoder](https://atcoder.jp/users/r1317)
 
 # 経験等
 ## AtCoder
