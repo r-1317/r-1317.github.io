@@ -46,13 +46,13 @@ nav ul ul a { font-weight: 400; color: #536070; padding-left: 2rem; }
 nav a[aria-current] { color: var(--accent); border-color: var(--accent); }
 main { min-width: 0; width: min(100%, 48rem); margin-inline: auto; }
 h1, h2, h3, h4, h5, h6 { line-height: 1.4; margin: 2rem 0 1rem; text-wrap: pretty; }
-main h1 {
+main :is(h1, h2) {
   font-size: 1.55rem;
   margin-top: 2.8rem;
   padding-bottom: .72rem;
   border-bottom: 1px solid var(--border);
 }
-main h1::before {
+main :is(h1, h2)::before {
   content: "";
   display: inline-block;
   width: .28rem;
@@ -62,9 +62,9 @@ main h1::before {
   vertical-align: -.1em;
   background: var(--accent);
 }
-h2 { font-size: 1.3rem; }
-h1 + h2 { margin-top: 1.4rem; }
-h3 { font-size: 1.12rem; }
+h3 { font-size: 1.3rem; }
+h2 + h3 { margin-top: 1.4rem; }
+h4 { font-size: 1.12rem; }
 main > :first-child { margin-top: 0; }
 p { margin: .9rem 0; }
 a { color: var(--accent); text-underline-offset: .2em; text-decoration-thickness: 1px; }
@@ -94,7 +94,7 @@ pre, th, tbody tr:nth-child(even) { background: #fafafa; }
   .layout { display: block; padding-block: 1.4rem 4rem; }
   nav { position: static; max-height: none; margin-bottom: 2rem; padding: .85rem 1rem;
         border: 1px solid var(--border); border-radius: 10px; }
-  main h1 { font-size: 1.35rem; }
+  main :is(h1, h2) { font-size: 1.35rem; }
   main ul, main ol { padding-left: 1.15rem; }
 }
 @media (max-width: 340px) {
